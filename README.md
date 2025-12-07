@@ -18,8 +18,8 @@ pip install uv
 ## 📥 Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/tu-repo.git
-cd tu-repo
+git clone https://github.com/valerianomacuri/fastapi-scaffolding.git
+cd fastapi-scaffolding
 ```
 
 ---
